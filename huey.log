@@ -1,0 +1,16 @@
+[2025-08-22 12:23:35,246] INFO:huey.consumer:MainThread:Huey consumer started with 1 thread, PID 17376 at 2025-08-22 12:23:35.246402
+[2025-08-22 12:23:35,247] INFO:huey.consumer:MainThread:Scheduler runs every 1 second(s).
+[2025-08-22 12:23:35,254] INFO:huey.consumer:MainThread:Periodic tasks are enabled.
+[2025-08-22 12:23:35,255] INFO:huey.consumer:MainThread:The following commands are available:
++ scripts.make_report.create_report
++ scripts.fetch_data.fetch_market_data
+[2025-08-22 12:23:35,260] INFO:huey:Worker-1:Executing scripts.fetch_data.fetch_market_data: 2b3efe07-1610-4555-a4b1-a74df7e6b0c8
+/app/scripts/fetch_data.py:73: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  data = yf.download(ticker, start=start_date, end=end_date, progress=False)
+/app/scripts/fetch_data.py:73: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  data = yf.download(ticker, start=start_date, end=end_date, progress=False)
+/app/scripts/fetch_data.py:73: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  data = yf.download(ticker, start=start_date, end=end_date, progress=False)
+[2025-08-22 12:23:36,059] INFO:huey:Worker-1:scripts.fetch_data.fetch_market_data: 2b3efe07-1610-4555-a4b1-a74df7e6b0c8 executed in 0.799s
+[2025-08-22 12:23:36,061] INFO:huey:Worker-1:Executing scripts.make_report.create_report: eb6a25fa-e38f-4ae1-8254-9971e5c2c82b
+[2025-08-22 12:23:36,087] INFO:huey:Worker-1:scripts.make_report.create_report: eb6a25fa-e38f-4ae1-8254-9971e5c2c82b executed in 0.025s

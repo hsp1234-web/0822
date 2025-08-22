@@ -1,0 +1,26 @@
+{
+    "report_generated_at": "2025-08-22 12:23:36",
+    "market_summary": [
+        {
+            "name": "S&P 500",
+            "latest_date": "2025-08-21",
+            "close": "6370.17",
+            "change": "-10.66",
+            "volume": "4,013,560,000"
+        },
+        {
+            "name": "Nasdaq",
+            "latest_date": "2025-08-21",
+            "close": "21100.31",
+            "change": "-12.21",
+            "volume": "6,530,580,000"
+        },
+        {
+            "name": "TSMC",
+            "latest_date": "2025-08-21",
+            "close": "1150.00",
+            "change": "10.00",
+            "volume": "23,424,804"
+        }
+    ]
+}

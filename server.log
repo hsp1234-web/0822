@@ -1,0 +1,5 @@
+INFO:     Will watch for changes in these directories: ['/app']
+ERROR:    [Errno 98] Address already in use
+--- (伺服器) 開始檢查與安裝依賴 ---
+所有伺服器依賴均已安裝。
+準備啟動 uvicorn 伺服器...
